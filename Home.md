@@ -2,3 +2,6 @@
 # Crypto Hide Coin
 
 In this repository, we have organize the tech specification reguard Crypto Hide Coin Decentralized Trustless Network
+
+Language list:
+* Italian Yellowpaper
