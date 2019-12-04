@@ -1,4 +1,4 @@
-Guida alla [Prefazione](https://github.com/CryptoHideCoin/Whitepaper/wiki/Yellowpaper-It-Prefazione)
+[Prefazione](https://github.com/CryptoHideCoin/Whitepaper/wiki/Yellowpaper-It-Prefazione) a questo documento
 
 **Definizioni**:
 
