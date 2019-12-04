@@ -2,8 +2,8 @@
 <br /><br />
 **Definizioni**:
 * [Il Registro Pubblico Decentralizzato](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-
-<br /><br />
 Registro-Pubblico-Decentralizzato)
+<br /><br />
 
 **Protocolli**:
 
