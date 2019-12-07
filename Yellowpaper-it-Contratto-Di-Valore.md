@@ -6,10 +6,16 @@ Una volta effettuata l'accettazione del **contratto di valore** tra le parti, es
 
 Di seguito sono riportate le caratteristiche di un contratto di valore:
 
-
-* Tipologia (type)
-* Nome esteso (name)
-* Nome breve (shortName)
-* Simbolo (symbol)
-
+| Proprietà | Originale | Descrizione |
+| ------ | ------ | ----- |
+| Tipologia | type | Specifica se si tratta del COIN di riferimento o di un TOKEN utente |
+| Nome esteso | name | Contiene il nome completo del COIN o del Token |
+| Nome breve | shortName | Contiene il nome breve del COIN o del Token |
+| Simbolo | symbol | Specifica il simbolo associato |
+| Assorbibili | burnable | Indica se i coin possono essere annullati dopo l'utilizzo |
+| Estendibili | mintable | Indica che il numero totale dei coin disponibili può essere incrementato al bisogno |
+| Numero limitato | limitless | Indica che il numero totale dei coin creabili non può andare oltre un certo valore |
+| Numero di decimali utilizzabili | numberOfDecimal | Specifica il numero di decimali massimo utilizzabile |
+| Numero di coin preminati | preminedNumber | Specifica il numero di coin che sono stati preassegnati al momento di startup del network |
+| Numero di coin totali | total | Specifica il numero di coin massimo creabile |
 
