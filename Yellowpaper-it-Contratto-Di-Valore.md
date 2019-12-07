@@ -5,3 +5,11 @@ Il **contratto di valore** consente di definire e fissare tutti i parametri del 
 Una volta effettuata l'accettazione del **contratto di valore** tra le parti, esso sarà immutabile nel corso del tempo.
 
 Di seguito sono riportate le caratteristiche di un contratto di valore:
+
+
+* Tipologia (type)
+* Nome esteso (name)
+* Nome breve (shortName)
+* Simbolo (symbol)
+
+
