@@ -1,4 +1,4 @@
-**Crypto Hide Coin Decentralized Trustless Network** garantisce _imparzialità_, _neutralità_ e _decentralizzazione_ tramite un sistema di ricompense per i servizi di notariato svolti da parte dei masternode.
-Ciò avviene attraverso un contratto di valore riconosciuto dalle parti in causa.
+**Crypto Hide Coin Decentralized Trustless Network** garantisce _imparzialità_, _neutralità_ e _decentralizzazione_ tramite un sistema di ricompense per i servizi di notariato svolti da parte di qualsiasi masternode.
+Ciò avviene attraverso il contratto di valore del COIN di riferimento della Transaction Chain e riconosciuto da tutte le parti in causa.
 
-Il contratto di valore 
+Il contratto di valore consente di definire e fissare tutti i parametri del COIN di riferimento della piattaforma e tutti i token utilizzabili all'interno della rete.
