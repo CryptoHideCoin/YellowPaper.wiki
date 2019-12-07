@@ -6,6 +6,9 @@
 * [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Definizione-del-Contratto-di-Valore)
 <br /><br />
 
+**Specifiche**:
+* [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Specifiche-del-Contratto-di-Valore)
+
 **Protocolli**:
 
 **Schede Tecniche**:
