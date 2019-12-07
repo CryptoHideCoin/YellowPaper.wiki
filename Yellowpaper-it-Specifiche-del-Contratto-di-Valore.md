@@ -2,4 +2,4 @@ Di seguito le specifiche del **contratto di valore** definito all'interno di [qu
 
 | Codice | Specifica |
 | ------ | ------ |
-| 1 | La piattaforma supporta COIN / Token esclusivi per name / shortName / symbol |
+| 1 | La piattaforma supporta COIN / Token esclusivi per **name** / **shortName** / **symbol** |
