@@ -16,6 +16,6 @@ Di seguito sono riportate le caratteristiche di un contratto di valore:
 | Estendibili | mintable | Indica che il numero totale dei coin disponibili può essere incrementato al bisogno |
 | Numero limitato | limitless | Indica che il numero totale dei coin creabili non può andare oltre un certo valore |
 | Numero di decimali utilizzabili | numberOfDecimal | Specifica il numero di decimali massimo utilizzabile |
-| Numero di coin preminati | preminedNumber | Specifica il numero di coin che sono stati preassegnati al momento di startup del network |
+| Numero di coin preminati | preminedNumber | Specifica il numero di coin che potrebbero essere preassegnati al momento di startup del network |
 | Numero di coin totali | total | Specifica il numero di coin massimo creabile |
 
