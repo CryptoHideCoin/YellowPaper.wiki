@@ -12,3 +12,8 @@ Di seguito la scheda tecnica del **contratto di valore** del coin di riferimento
 | numberOfDecimal | 8 |
 | preminedNumber | 250.000.000 |
 | total | 1.300.000.000 |
+
+
+[table]
+[tr][td]Cell 1[/td][td]Cell 2[/td][/tr]
+[/table]
