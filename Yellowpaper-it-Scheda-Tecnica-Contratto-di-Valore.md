@@ -2,6 +2,9 @@ Di seguito la scheda tecnica del **contratto di valore** del coin di riferimento
 
 | Proprietà | Valore |
 | ------ | ------ |
+|-
+| style="color: red" | row1cell1
+|-
 | type | COIN |
 | name | Crypto Hide Coin Decentralized Trustless Network |
 | shortName | CHCS DTN |
@@ -14,6 +17,3 @@ Di seguito la scheda tecnica del **contratto di valore** del coin di riferimento
 | total | 1.300.000.000 |
 
 
-[table]
-[tr][td]Cell 1[/td][td]Cell 2[/td][/tr]
-[/table]
