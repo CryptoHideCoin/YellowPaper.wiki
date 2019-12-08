@@ -10,5 +10,5 @@ Di seguito la scheda tecnica del **contratto di valore** del coin di riferimento
 | mintable | NO |
 | limitless | NO |
 | numberOfDecimal | 8 |
-| preminedNumber | 250000000 |
-| total | 1300000000 |
+| preminedNumber | 250.000.000 |
+| total | 1.300.000.000 |
