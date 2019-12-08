@@ -7,11 +7,11 @@
 <br /><br />
 
 **Specifiche**:
-* [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Scheda-Tecnica-Contratto-di-Valore)
+* [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Specifiche-del-Contratto-di-Valore)
 <br /><br />
 
 **Protocolli**:
 <br /><br />
 
 **Schede Tecniche**:
-* [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Specifiche-del-Contratto-di-Valore)
+* [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Scheda-Tecnica-Contratto-di-Valore)
