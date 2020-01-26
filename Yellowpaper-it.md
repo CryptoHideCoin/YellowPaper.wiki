@@ -16,3 +16,4 @@
 
 **Schede Tecniche**:
 * [Il Contratto di valore](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Scheda-Tecnica-Contratto-di-Valore)
+* [La Transaction Chain](https://github.com/CryptoHideCoin/YellowPaper/wiki/Yellowpaper-it-Scheda-Tecnica-La-Transaction-Chain)
