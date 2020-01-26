@@ -5,7 +5,7 @@ Con il termine **Transaction Chain** viene inteso il seguente insieme di element
 * La quantità e l'unità temporale di richieste analizzate ai fini dell'ampliamento del registro
 * Il sistema delle ricompense ai masternode deputati all'ampliamento dei registro
 * Il metodo di sincronizzazione delle informazioni condivise
-
+<br />
 Di seguito sono riportate le caratteristiche di un contratto di valore:
 
 | Proprietà | Originale | Descrizione |
